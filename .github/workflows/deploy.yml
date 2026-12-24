@@ -8,7 +8,7 @@ jobs:
   build:
     permissions:
       contents: read
-    uses: matt-riley/matt-riley-ci/.github/workflows/ci.yml@4619c6135c37e9dd04e0e000466f4ae037c6d6e8 # v4
+    uses: matt-riley/matt-riley-ci/.github/workflows/ci.yml@73f1684bb6cf66addb5e70c3985271385ef83468 # v4
     with:
       install: true
       build: true
@@ -19,7 +19,7 @@ jobs:
     needs: build
     permissions:
       contents: read
-    uses: matt-riley/matt-riley-ci/.github/workflows/cloudflare-pages-deploy.yml@4619c6135c37e9dd04e0e000466f4ae037c6d6e8 # v4
+    uses: matt-riley/matt-riley-ci/.github/workflows/cloudflare-pages-deploy.yml@73f1684bb6cf66addb5e70c3985271385ef83468 # v4
     with:
       project-name: mysite
       artifact-name: pages-site
